@@ -1,0 +1,24 @@
+body{
+    text-align: center;
+}
+p{
+    color: red;
+}
+p{
+    text-align: right;
+    background-color: coral;
+    color: green;
+    color: #666;
+}
+#texto_centralizado{
+    text-align: center;
+}
+.grupo{
+    text-align: left;
+    color: darkmagenta;
+    border-radius: 10px;
+    margin: 50px;
+    padding: 400px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
